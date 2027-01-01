@@ -65,5 +65,8 @@
     "playwright": "^1.55.1",
     "typescript": "~5.8.0",
     "typescript-eslint": "^8.74.0"
+  },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
   }
 }
